@@ -145,6 +145,63 @@ input[type=text],textarea{width:100%;font:inherit;border:2px solid var(--line);b
 .tag{font-size:10px;font-weight:900;color:var(--muted);background:var(--card);border-radius:8px;padding:0 6px;margin-left:4px}
 .selrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
 select,input[type=date]{width:100%;min-width:0;display:block;font:inherit;border:2px solid var(--line);border-radius:14px;padding:10px 12px;background:#fff;color:var(--ink);-webkit-appearance:none;appearance:none;min-height:48px}
+.wkhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.wkhead h2{margin:0}
+.wkhead small{color:var(--muted);font-size:12px;font-weight:700;margin-left:8px}
+.lnk{font-size:13px;font-weight:900;color:var(--accent);padding:10px 4px 10px 12px;min-height:44px}
+.wk{display:flex;align-items:center;gap:12px;background:#fff;border-radius:16px;padding:10px 12px;margin-top:8px;width:100%;text-align:left;min-height:56px}
+.wk .mk{flex:none;width:36px;height:36px;border-radius:50%;border:2.5px dashed var(--main);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:20px;color:var(--accent)}
+.wk.done .mk{border:0;background:var(--done);color:#2E9A72}
+.wk.done .mk.m3,.wk.done .mk.m4{background:#FFF1D6;color:#B9862A}
+.wk .tx{min-width:0;flex:1;font-weight:700;line-height:1.4;overflow-wrap:anywhere}
+.wk .tx small{display:block;font-size:11px;color:var(--muted);font-weight:900}
+.wk .go{flex:none;font-size:12px;font-weight:900;color:var(--accent)}
+.solved{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;margin-top:10px;text-align:left}
+.solved span{background:#fff;border-radius:14px;padding:8px 12px;font-size:12px;color:var(--muted);font-weight:700}
+.solved b{display:block;font-size:20px;color:var(--ink)}
+.mkpick{display:grid;gap:8px;margin:12px 0 4px}
+.mkpick button{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:16px;padding:12px 14px;font-weight:900;text-align:left;border:2px solid transparent;min-height:56px}
+.mkpick button.on{border-color:var(--accent);background:var(--sub)}
+.mkpick button b{flex:none;width:34px;height:34px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;color:var(--accent)}
+.wkrow{display:grid;grid-template-columns:108px minmax(0,1fr);gap:8px;margin-bottom:8px}
+.sbrow{display:flex;align-items:center;gap:10px;background:var(--card);border-radius:14px;padding:10px 12px;margin-top:8px;font-weight:700}
+.sbrow span:last-child{margin-left:auto;font-size:13px;color:var(--muted)}
+input[type=number]{width:100%;min-width:0;font:inherit;border:2px solid var(--line);border-radius:14px;padding:10px 12px;background:#fff;color:var(--ink);min-height:48px;-moz-appearance:textfield}
+.st-chip{flex:none;font-size:11px;font-weight:900;border-radius:999px;padding:2px 9px;white-space:nowrap;background:#fff;color:var(--muted);border:1.5px solid var(--line)}
+.st-chip.ok,.st-chip.done{background:var(--done);color:#2E9A72;border-color:var(--done)}
+.st-chip.ahead{background:var(--sub);color:#3A93C6;border-color:var(--sub)}
+.st-chip.behind,.st-chip.late{background:#FFF1D6;color:#B9862A;border-color:#FFF1D6}
+.rt{display:grid;grid-template-columns:76px minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;text-align:left;background:#fff;border-radius:14px;padding:9px 12px;margin-top:8px;min-height:56px}
+.rt .rl{font-size:12px;font-weight:900;color:var(--muted);line-height:1.3}
+.rt .rb{min-width:0}
+.rt .rb b{display:block;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rt .steps{display:flex;gap:3px;margin-top:5px}
+.rt .steps i{flex:1;height:7px;border-radius:999px;background:var(--card);overflow:hidden;max-width:56px}
+.rt .steps i u{display:block;height:100%;background:linear-gradient(90deg,var(--main),var(--accent));border-radius:999px}
+.rt .steps i.dn{background:#7DCFA9}
+.lane{background:var(--card);border-radius:22px;padding:14px 14px 10px;margin-bottom:14px}
+.lane h3{margin:0 0 6px;font-size:16px;font-weight:900;display:flex;align-items:center;gap:8px}
+.bk{position:relative;display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;width:100%;text-align:left;padding:8px 0;min-height:48px}
+.bk::before{content:"";position:absolute;left:14px;top:0;bottom:0;width:2px;background:var(--line)}
+.bk:first-of-type::before{top:22px}
+.bk.last::before{bottom:calc(100% - 22px)}
+.bk .dot{position:relative;z-index:1;width:30px;height:30px;border-radius:50%;background:#fff;border:2.5px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900;color:var(--muted);margin-top:2px}
+.bk.dn .dot{background:#7DCFA9;border-color:#7DCFA9;color:#fff}
+.bk.cur .dot{border-color:var(--accent);color:var(--accent);box-shadow:0 0 0 4px var(--sub)}
+.bk .bd{min-width:0;background:#fff;border-radius:14px;padding:9px 12px}
+.bk.fu .bd{background:transparent;padding:6px 0}
+.bk .nm{font-weight:900;line-height:1.4;overflow-wrap:anywhere}
+.bk.fu .nm{color:var(--muted);font-weight:700}
+.bk .src{font-size:10px;font-weight:900;color:var(--muted);background:var(--card);border-radius:8px;padding:0 6px;margin-left:6px;white-space:nowrap}
+.bk .bar{display:block;height:10px;background:var(--card);margin:7px 0 5px}
+.bk .ln{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--muted);font-weight:700}
+.bk .ln b{color:var(--ink);font-size:14px}
+.wkbox{background:var(--card);border-radius:16px;padding:10px;margin-bottom:10px}
+.rng{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto;gap:8px;align-items:center;margin-top:8px;font-weight:900}
+.wkbox .muted{margin:6px 2px 0}
+.wkbox .wkrow{margin:8px 0 0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+textarea.rep{min-height:190px;font-size:13px;line-height:1.6}
 select{padding-right:34px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2365B8E5' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 12px center}
 </style>
 </head>
@@ -161,6 +218,18 @@ select{padding-right:34px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='
   <section id="v-home" class="hide">
     <div id="home-room"></div>
     <div class="say"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4l4.2 9.6L34 15l-7.5 6.7L28.6 32 20 26.8 11.4 32l2.1-10.3L6 15l9.8-1.4z" fill="#FFE59A" stroke="#E8B94A" stroke-width="2" stroke-linejoin="round"/></svg><span id="home-say"></span></div>
+    <div class="card hide" id="wk-card">
+      <div class="wkhead"><h2>今週の3つ<small id="wk-count"></small></h2><button class="lnk" id="wk-edit">直す</button></div>
+      <div id="wk-list"></div>
+      <button class="solved" id="solved-btn" aria-label="解けるようになった問題を科目ごとに見る">
+        <span>今週 解けた<b id="sv-week">0問</b></span>
+        <span>解けるようになった<b id="sv-grad">0問</b></span>
+      </button>
+    </div>
+    <div class="card hide" id="rt-card">
+      <div class="wkhead"><h2>計画のルート</h2><button class="lnk" data-go="route">くわしく</button></div>
+      <div id="rt-mini"></div>
+    </div>
     <div class="card">
       <div class="goalrow">
         <button class="ring" id="goal-btn" aria-label="毎日の目安を変える">
@@ -180,6 +249,13 @@ select{padding-right:34px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='
       <button class="btn soft" data-go="review">出し直し</button>
       <button class="btn soft" data-go="room">お部屋</button>
     </div>
+  </section>
+
+  <!-- 計画のルート -->
+  <section id="v-route" class="hide">
+    <div class="wkhead"><h2>計画のルート</h2><button class="lnk" data-go="home">ホームへ</button></div>
+    <p class="muted" style="margin:-4px 0 12px">上から順に進む本の道すじだよ（塾の計画の順番がもと）。本をタップすると、進み具合や「いつまでに」を直せる</p>
+    <div id="rt-full"></div>
   </section>
 
   <!-- お部屋 -->
@@ -366,8 +442,8 @@ const hm = m => (m >= 60 ? Math.floor(m / 60) + '時間' : '') + (m % 60 || m < 
 const hours = m => (Math.round(m / 6) / 10) + '時間';
 
 function show(tab) {
-  ['home', 'room', 'study', 'review', 'shop'].forEach(t => $('v-' + t).classList.toggle('hide', t !== tab));
-  document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === tab));
+  ['home', 'room', 'study', 'review', 'shop', 'route'].forEach(t => $('v-' + t).classList.toggle('hide', t !== tab));
+  document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === (tab === 'route' ? 'home' : tab)));
   window.scrollTo(0, 0);
   if (tab === 'review') loadReview();
 }
@@ -400,7 +476,233 @@ function renderHome() {
   $('home-say').textContent = weekLeft <= 0 ? `今週の目標 ${hours(S.weeklyGoal)} クリア！ すごい！`
     : S.todayMinutes === 0 ? `今日は${S.todayKind}。目安は${hm(S.todayTarget)}、まずは50分からはじめよう！`
     : left > 0 ? `今日の目安まで、あと${hm(left)}！` : `今日の目安クリア！ 今週はあと${hm(weekLeft)}`;
+  renderWeekly(); renderRoute();
 }
+
+// ---------- 今週の3つ ----------
+const MARK_TEXT = { '◎': 'ひとりで解けた', '○': 'ヒントがあれば解けた', '△': '答えを見たら分かった', '×': 'まだ分からない' };
+function renderWeekly() {
+  const card = $('wk-card');
+  if (!('weekly' in S)) { card.classList.add('hide'); return; } // 裏側がまだ古いときは出さない
+  card.classList.remove('hide');
+  $('sv-week').textContent = (S.solvedWeek || 0) + '問';
+  $('sv-grad').textContent = S.review.graduated + '問';
+  const box = $('wk-list'), w = S.weekly;
+  box.innerHTML = '';
+  if (!w || !w.items.length) {
+    $('wk-count').textContent = ''; $('wk-edit').classList.add('hide');
+    box.innerHTML = '<p class="muted" style="margin:0 0 10px">今週「これだけはやる」を3つ決めよう。日曜にお兄ちゃんと決めるのがおすすめ</p><button class="btn main" id="wk-new">3つを決める</button>';
+    $('wk-new').onclick = () => editWeekly('new');
+    return;
+  }
+  const done = w.items.filter(x => x.mark).length;
+  $('wk-count').textContent = `${done} / ${w.items.length}`;
+  $('wk-edit').classList.remove('hide');
+  const marks = S.marks || Object.keys(MARK_TEXT);
+  w.items.forEach(it => {
+    const b = document.createElement('button');
+    b.className = 'wk' + (it.mark ? ' done' : '');
+    b.innerHTML = '<span class="mk"></span><span class="tx"><small></small><span></span></span><span class="go"></span>';
+    const mk = b.querySelector('.mk');
+    mk.textContent = it.mark || ''; if (it.mark) mk.classList.add('m' + (marks.indexOf(it.mark) + 1));
+    b.querySelector('small').textContent = it.subject;
+    b.querySelector('.tx span').textContent = it.text;
+    b.querySelector('.go').textContent = it.mark ? '' : 'やった';
+    b.onclick = () => markWeeklySheet(it);
+    box.appendChild(b);
+  });
+  if (done === w.items.length) {
+    const n = document.createElement('button');
+    n.className = 'btn main'; n.style.marginTop = '12px'; n.textContent = '次の3つを決める';
+    n.onclick = () => editWeekly('new');
+    box.appendChild(n);
+  }
+}
+function markWeeklySheet(it) {
+  const marks = S.marks || Object.keys(MARK_TEXT);
+  sheet(`<h2 style="margin-bottom:2px">どうだった？</h2><p class="muted" id="mk-what" style="margin:0"></p><div class="mkpick">${marks.map(m => `<button data-mk="${m}" class="${it.mark === m ? 'on' : ''}"><b>${m}</b>${MARK_TEXT[m] || ''}</button>`).join('')}</div><p class="muted" style="margin:6px 0 0">どれを選んでも、もらえるコインは同じだよ。正直な印が、次の作戦のヒントになる</p><p class="msg" id="mk-msg" role="status" aria-live="polite"></p>`, el => {
+    el.querySelector('#mk-what').textContent = `${it.subject}：${it.text}`;
+    el.querySelectorAll('[data-mk]').forEach(b => b.onclick = () => {
+      el.querySelectorAll('button').forEach(x => x.disabled = true);
+      el.querySelector('#mk-msg').textContent = '保存中…';
+      call('markWeekly', it.id, b.dataset.mk).then(res => {
+        el.remove(); apply(res.state);
+        const r = res.reward;
+        if (!r) toast('印を直したよ');
+        else if (r.bookDone) modal(`<h3>1冊 おわり！</h3><p style="font-weight:700;margin:0 0 4px" id="bd-name"></p><div class="rw"><div><b>+${r.exp}</b><small>EXP</small></div><div><b>+${r.coins + r.allBonus + r.bookBonus}</b><small>コイン（1冊ボーナス+${r.bookBonus}）</small></div></div>${r.levelUp ? `<div class="lvup">Lv${r.levelUp}にアップ！</div>` : ''}`), document.getElementById('bd-name').textContent = r.bookDone;
+        else if (r.allBonus) modal(`<h3>3つ ぜんぶ ふり返った！</h3><div class="rw"><div><b>+${r.exp}</b><small>EXP</small></div><div><b>+${r.coins + r.allBonus}</b><small>コイン（ボーナス+${r.allBonus}）</small></div></div>${r.levelUp ? `<div class="lvup">Lv${r.levelUp}にアップ！</div>` : ''}`);
+        else toast(r.coins ? `きろくしたよ・+${r.exp}EXP・+${r.coins}コイン${r.levelUp ? `・Lv${r.levelUp}にアップ！` : ''}` : 'きろくしたよ');
+      }).catch(e => { el.querySelectorAll('button').forEach(x => x.disabled = false); el.querySelector('#mk-msg').textContent = e.message || '保存できませんでした。もう一度押してね'; });
+    });
+  });
+}
+function editWeekly(mode) {
+  const cur = mode === 'new' || !S.weekly ? [] : S.weekly.items;
+  const subs = S.subjects.concat(S.subjects.indexOf('その他') < 0 ? ['その他'] : []);
+  const route = S.route || [], lanes = S.lanes || [];
+  // えらべる本：レーンごとに「いまの本」と「次の本」
+  const open = l => route.filter(b => b.lane === l && !b.skip && b.st.tone !== 'done').slice(0, 2);
+  const book = id => route.find(b => b.id === id);
+  const prefer = ['英語・文法', '数学', '物理'];
+  const rows = [0, 1, 2].map(i => `<div class="wkbox" data-row="${i}"><select data-wb aria-label="${i + 1}つ目の本"></select><div class="rng hide" data-rng><input type="number" inputmode="numeric" min="1" data-wf aria-label="どこから"><span>〜</span><input type="number" inputmode="numeric" min="1" data-wto aria-label="どこまで"><span data-wu></span></div><p class="muted hide" data-wh></p><div class="wkrow hide" data-free><select data-ws aria-label="科目"></select><input type="text" data-wt maxlength="40" aria-label="やること" placeholder="例：実力テストの解き直し"></div></div>`).join('');
+  sheet(`<h2>${mode === 'new' ? '今週の3つを決める' : '今週の3つを直す'}</h2><p class="muted" style="margin:-4px 0 12px">ルートの本から選んで「どこからどこまで」を入れてね。印を付けると、ルートが進むよ</p>${rows}<button class="btn main" id="wk-save" style="margin-top:6px">これで決める</button>${mode === 'new' ? '' : '<button class="btn" style="margin-top:8px;color:var(--muted);font-size:14px" id="wk-renew">新しい週の3つに入れかえる</button>'}<p class="msg" id="wk-msg" role="status" aria-live="polite"></p>`, el => {
+    el.querySelectorAll('[data-row]').forEach((row, i) => {
+      const sel = row.querySelector('[data-wb]'), rng = row.querySelector('[data-rng]'), free = row.querySelector('[data-free]'), hint = row.querySelector('[data-wh]');
+      const add = (parent, v, t) => { const o = document.createElement('option'); o.value = v; o.textContent = t; parent.appendChild(o); };
+      add(sel, '', '（入れない）');
+      lanes.forEach(l => { const bs = open(l); if (!bs.length) return; const g = document.createElement('optgroup'); g.label = l; bs.forEach(b => add(g, b.id, b.name)); sel.appendChild(g); });
+      add(sel, 'free', 'その他（自由に書く）');
+      const ws = row.querySelector('[data-ws]'); subs.forEach(n => add(ws, n, n));
+      const sync = fill => {
+        const b = book(sel.value);
+        rng.classList.toggle('hide', !b); hint.classList.toggle('hide', !b); free.classList.toggle('hide', sel.value !== 'free');
+        if (!b) return;
+        row.querySelector('[data-wu]').textContent = b.unit;
+        if (fill) { row.querySelector('[data-wf]').value = (b.done || 0) + 1; row.querySelector('[data-wto]').value = b.st.need ? Math.min(b.total, (b.done || 0) + b.st.need) : ''; }
+        hint.textContent = b.total > 0 ? `いま ${b.done || 0} / ${b.total}${b.unit}${b.st.need ? `・予定どおりなら週に${b.st.need}${b.unit}` : ''}` : 'この本の「全部の量」は、ルートの画面で入れられるよ';
+      };
+      const c = cur[i];
+      if (c && c.bookId && book(c.bookId)) { if (!sel.querySelector(`option[value="${c.bookId}"]`)) add(sel, c.bookId, book(c.bookId).name); sel.value = c.bookId; sync(false); row.querySelector('[data-wf]').value = c.from; row.querySelector('[data-wto]').value = c.to; }
+      else if (c) { sel.value = 'free'; ws.value = subs.indexOf(c.subject) > -1 ? c.subject : subs[0]; row.querySelector('[data-wt]').value = c.text; sync(false); }
+      else if (mode === 'new') { const b = open(prefer[i])[0]; sel.value = b ? b.id : (route.length ? '' : 'free'); sync(true); }
+      else sync(false);
+      sel.onchange = () => sync(true);
+    });
+    const msg = el.querySelector('#wk-msg');
+    el.querySelector('#wk-save').onclick = () => {
+      const items = []; let bad = '';
+      el.querySelectorAll('[data-row]').forEach(row => {
+        const v = row.querySelector('[data-wb]').value, b = book(v);
+        if (b) {
+          const f = Number(row.querySelector('[data-wf]').value), t = Number(row.querySelector('[data-wto]').value);
+          if (!(t >= 1) || !(f >= 1) || t < f) bad = bad || `「${b.name}」の「どこからどこまで」を入れてね（入れないなら、本を「（入れない）」に）`;
+          else items.push({ bookId: b.id, from: f, to: t });
+        } else if (v === 'free') {
+          const t = row.querySelector('[data-wt]').value.trim();
+          if (t) items.push({ subject: row.querySelector('[data-ws]').value, text: t });
+        }
+      });
+      if (bad) return msg.textContent = bad;
+      if (!items.length) return msg.textContent = '1つ以上、やることを入れてね';
+      el.querySelectorAll('button,select,input').forEach(x => x.disabled = true); msg.textContent = '保存中…';
+      call('setWeekly', items, mode).then(st => { el.remove(); apply(st); toast(mode === 'new' ? '今週の3つを決めたよ' : '直したよ'); })
+        .catch(e => { el.querySelectorAll('button,select,input').forEach(x => x.disabled = false); msg.textContent = e.message || '保存できませんでした。もう一度押してね'; });
+    };
+    const re = el.querySelector('#wk-renew');
+    if (re) re.onclick = () => { el.remove(); editWeekly('new'); };
+  });
+}
+
+// ---------- 計画のルート ----------
+const md = d => d ? Number(d.slice(5, 7)) + '/' + Number(d.slice(8, 10)) : '';
+function laneBooks(l) { return (S.route || []).filter(b => b.lane === l && !b.skip); }
+function renderRoute() {
+  const card = $('rt-card');
+  if (!S.route || !S.lanes) { card.classList.add('hide'); return; } // 裏側がまだ古いときは出さない
+  card.classList.remove('hide');
+  const mini = $('rt-mini'), full = $('rt-full');
+  mini.innerHTML = ''; full.innerHTML = '';
+  S.lanes.forEach(l => {
+    const bs = laneBooks(l); if (!bs.length) return;
+    const cur = bs.find(b => b.st.tone !== 'done');
+    // ホーム：1科目1行
+    const r = document.createElement('button');
+    r.className = 'rt';
+    r.innerHTML = `<span class="rl"></span><span class="rb"><b></b><span class="steps">${bs.map(b => `<i class="${b.st.tone === 'done' ? 'dn' : ''}">${b === cur ? `<u style="width:${b.st.pct}%"></u>` : ''}</i>`).join('')}</span></span><span class="st-chip"></span>`;
+    r.querySelector('.rl').textContent = l;
+    r.querySelector('b').textContent = cur ? cur.name : 'ぜんぶ おわり！';
+    const chip = r.querySelector('.st-chip'), tone = cur ? cur.st.tone : 'done';
+    chip.classList.add(tone); chip.textContent = tone === 'setup' ? 'これから' : tone === 'nodue' ? `${cur.st.pct}%` : cur ? cur.st.label : 'おわり';
+    r.onclick = () => { show('route'); const t = document.querySelector(`[data-lane="${l}"]`); if (t) t.scrollIntoView({ block: 'start' }); };
+    mini.appendChild(r);
+    // くわしく：本の道すじ
+    const box = document.createElement('div');
+    box.className = 'lane'; box.dataset.lane = l;
+    box.innerHTML = '<h3></h3>';
+    box.querySelector('h3').textContent = l;
+    bs.forEach((b, i) => {
+      const k = b.st.tone === 'done' ? 'dn' : b === cur ? 'cur' : 'fu';
+      const e = document.createElement('button');
+      e.className = `bk ${k}${i === bs.length - 1 ? ' last' : ''}`;
+      e.innerHTML = `<span class="dot">${k === 'dn' ? '✓' : i + 1}</span><span class="bd"><span class="nm"></span>${k === 'cur' ? `<span class="bar"><i style="width:${b.st.pct}%"></i></span><span class="ln"></span>` : ''}</span>`;
+      const nm = e.querySelector('.nm'); nm.textContent = b.name;
+      if (b.src) { const t = document.createElement('span'); t.className = 'src'; t.textContent = b.src === '塾' ? '塾の計画' : b.src === '学校・塾' ? '学校と塾の計画' : b.src === '学校' ? '学校の本' : b.src; nm.appendChild(t); }
+      if (k === 'cur') {
+        const ln = e.querySelector('.ln');
+        if (b.st.tone === 'setup') ln.textContent = 'タップして「全部の量」と「いまどこ」を入れよう';
+        else {
+          ln.innerHTML = '<b></b><span></span><span class="st-chip"></span>';
+          ln.querySelector('b').textContent = `${b.done || 0} / ${b.total}${b.unit}`;
+          ln.querySelector('span').textContent = `あと${b.st.left}${b.unit}${b.due ? `・${md(b.due)}まで` : ''}${b.st.need && b.st.tone !== 'late' ? `・週に${b.st.need}${b.unit}` : ''}`;
+          const c2 = ln.querySelector('.st-chip'); c2.classList.add(b.st.tone); c2.textContent = b.st.label;
+        }
+      }
+      e.onclick = () => bookSheet(b);
+      box.appendChild(e);
+    });
+    const plus = document.createElement('button');
+    plus.className = 'lnk'; plus.textContent = '＋ 本を足す'; plus.style.paddingLeft = '40px';
+    plus.onclick = () => sheet(`<h2>${l}に本を足す</h2><div class="field"><label>本の名前</label><input type="text" id="ab-name" maxlength="30"></div><button class="btn main" id="ab-save">足す</button><p class="msg" id="ab-msg" role="status" aria-live="polite"></p>`, el => {
+      el.querySelector('#ab-save').onclick = () => {
+        const n = el.querySelector('#ab-name').value.trim(); if (!n) return el.querySelector('#ab-msg').textContent = '本の名前を入れてね';
+        call('addBook', l, n).then(st => { el.remove(); apply(st); toast('足したよ'); }).catch(e => { el.querySelector('#ab-msg').textContent = e.message || '保存できませんでした'; });
+      };
+    });
+    box.appendChild(plus);
+    full.appendChild(box);
+  });
+}
+function bookSheet(b) {
+  let unit = b.unit;
+  const units = S.units || ['章', '題', 'ページ', '語', '回'];
+  const m = b.m || {}, marks = (S.marks || []).filter(k => m[k] > 0).map(k => `${k}${m[k]}`).join(' ');
+  sheet(`<h2 style="margin-bottom:10px">本の進み具合</h2>
+    <div class="field"><label>本の名前</label><input type="text" id="bk-name" maxlength="30"></div>
+    <div class="field"><label>数え方</label><div class="chips">${units.map(u => `<button class="chip ${u === unit ? 'on' : ''}" data-bu="${u}">${u}</button>`).join('')}</div></div>
+    <div class="two"><div class="field"><label>全部でいくつ？（目次を見てね）</label><input type="number" inputmode="numeric" min="0" id="bk-total"></div><div class="field"><label>いま、いくつ目まで終わった？</label><input type="number" inputmode="numeric" min="0" id="bk-done"></div></div>
+    <div class="field"><label>いつまでに終わらせる？（空でもいい）</label><input type="date" id="bk-due"></div>
+    ${marks ? `<p class="muted" style="margin:-6px 0 12px">この本でつけた印：${marks}</p>` : ''}
+    <button class="btn main" id="bk-save">これで決める</button>
+    <button class="btn" style="margin-top:8px;color:var(--muted);font-size:14px" id="bk-skip">この本は使わない（ルートから外す）</button>
+    <p class="msg" id="bk-msg" role="status" aria-live="polite"></p>`, el => {
+    el.querySelector('#bk-name').value = b.name;
+    el.querySelector('#bk-total').value = b.total || '';
+    el.querySelector('#bk-done').value = b.total || b.done ? b.done || 0 : '';
+    el.querySelector('#bk-due').value = b.due || '';
+    el.querySelectorAll('[data-bu]').forEach(x => x.onclick = () => { unit = x.dataset.bu; el.querySelectorAll('[data-bu]').forEach(y => y.classList.toggle('on', y === x)); });
+    const msg = el.querySelector('#bk-msg');
+    const send = patch => {
+      el.querySelectorAll('button,input').forEach(x => x.disabled = true); msg.textContent = '保存中…';
+      call('setBook', b.id, patch).then(st => { el.remove(); apply(st); toast(patch.skip ? 'ルートから外したよ' : '直したよ'); })
+        .catch(e => { el.querySelectorAll('button,input').forEach(x => x.disabled = false); msg.textContent = e.message || '保存できませんでした。もう一度押してね'; });
+    };
+    el.querySelector('#bk-save').onclick = () => {
+      const name = el.querySelector('#bk-name').value.trim(); if (!name) return msg.textContent = '本の名前を入れてね';
+      send({ name: name, unit: unit, total: Number(el.querySelector('#bk-total').value) || 0, done: Number(el.querySelector('#bk-done').value) || 0, due: el.querySelector('#bk-due').value || '' });
+    };
+    el.querySelector('#bk-skip').onclick = () => { if (confirm(`「${b.name}」をルートから外す？`)) send({ skip: true }); };
+  });
+}
+$('wk-edit').onclick = () => editWeekly('edit');
+$('solved-btn').onclick = () => {
+  const by = (S.review && S.review.bySubject) || {}, keys = Object.keys(by).sort((a, b) => by[b].active - by[a].active);
+  const list = keys.length ? keys.map((k, i) => `<div class="sbrow"><span data-sb="${i}"></span><span>練習中 ${by[k].active}問・卒業 ${by[k].graduated}問</span></div>`).join('') : '<p class="muted">間違えた問題を「出し直し」に登録すると、ここに科目ごとの数が出るよ</p>';
+  sheet(`<h2>解けるようになった問題</h2><p class="muted" style="margin:-4px 0 6px">練習中が多い科目は、いま伸びしろが大きいところ</p>${list}<button class="btn soft" id="rep-btn" style="margin-top:14px">今週のまとめを作る（Geminiに見せる用）</button><div id="rep-box" class="hide" style="margin-top:10px"><textarea class="rep" id="rep-text" readonly></textarea><button class="btn main" id="rep-copy" style="margin-top:8px">コピーする</button></div><p class="msg" id="rep-msg" role="status" aria-live="polite"></p>`, el => {
+    el.querySelectorAll('[data-sb]').forEach((x, i) => { x.textContent = keys[i]; });
+    const msg = el.querySelector('#rep-msg');
+    el.querySelector('#rep-btn').onclick = e => {
+      e.target.disabled = true; msg.textContent = '作っています…';
+      call('weekReport').then(d => { msg.textContent = ''; el.querySelector('#rep-text').value = d.text; el.querySelector('#rep-box').classList.remove('hide'); e.target.classList.add('hide'); })
+        .catch(err => { e.target.disabled = false; msg.textContent = err.message || '作れませんでした。もう一度押してね'; });
+    };
+    el.querySelector('#rep-copy').onclick = () => {
+      const t = el.querySelector('#rep-text');
+      const ok = () => { msg.textContent = 'コピーしたよ。Geminiにはりつけてね'; };
+      const old = () => { t.focus(); t.select(); t.setSelectionRange(0, t.value.length); try { document.execCommand('copy') ? ok() : (msg.textContent = '文を長押ししてコピーしてね'); } catch (x) { msg.textContent = '文を長押ししてコピーしてね'; } };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t.value).then(ok).catch(old); else old();
+    };
+  });
+};
 $('goal-btn').onclick = () => {
   const wd = [1, 1.5, 2, 2.5, 3, 4], hd = [4, 5, 6, 7.5, 8, 10];
   let a = S.weekdayGoal / 60, b = S.holidayGoal / 60;
@@ -586,7 +888,8 @@ function renderLog() {
   $('st-log').innerHTML = `<div class="mhead"><button id="log-prev" aria-label="前の月">‹</button><b>${y}年${m}月</b><button id="log-next" aria-label="次の月" ${mo >= H.today.slice(0, 7) ? 'disabled' : ''}>›</button></div>
     <div class="sum2"><div><small>この月</small><b>${hm(H.monthMinutes)}</b></div><div><small>これまでの合計</small><b>${hours(H.totalMinutes)}</b></div></div>
     <div class="cal">${cells}</div>${detail}
-    <button class="btn main" id="log-new">記録を足す（忘れた日の分）</button>`;
+    <button class="btn main" id="log-new">記録を足す（忘れた日の分）</button>${S && S.importFrom ? '<button class="btn soft" style="margin-top:10px" id="log-imp">ねこ勤怠の時間をまとめて入れる</button>' : ''}`;
+  if ($('log-imp')) $('log-imp').onclick = importSheet;
   $('log-prev').onclick = () => loadLog(shiftMonth(mo, -1));
   $('log-next').onclick = () => loadLog(shiftMonth(mo, 1));
   $('st-log').querySelectorAll('[data-d]').forEach(b => b.onclick = () => { logSel = b.dataset.d; renderLog(); });
@@ -598,7 +901,7 @@ function renderLog() {
       el.className = 'rec';
       el.innerHTML = '<span><span class="s"></span><span class="tag"></span><span class="memo"></span></span><span class="m"></span><span class="muted">›</span>';
       el.querySelector('.s').textContent = r.subject;
-      const tag = el.querySelector('.tag'); if (r.manual) tag.textContent = r.manual === '手入力' ? 'あとから入力' : '直した'; else tag.remove();
+      const tag = el.querySelector('.tag'); if (r.manual) tag.textContent = r.manual === '手入力' ? 'あとから入力' : r.manual === '取りこみ' ? '取りこみ' : '直した'; else tag.remove();
       el.querySelector('.memo').textContent = r.memo;
       el.querySelector('.m').textContent = hm(r.minutes);
       el.onclick = () => editRecord(r);
@@ -608,6 +911,49 @@ function renderLog() {
   }
 }
 // r があれば直す、なければ足す
+// ねこ勤怠の時間を、日ごとの合計でまとめて入れる。1行に「12/5 1:28」の形（Gemini がスクショから作る）
+function parseDays(text, today) {
+  const out = [], seen = {};
+  String(text || '').replace(/[０-９：／]/g, c => String.fromCharCode(c.charCodeAt(0) - 0xFEE0)).split(/\n/).forEach(line => {
+    const d = line.match(/(?:(\d{4})[-\/年])?\s*(\d{1,2})\s*[-\/月]\s*(\d{1,2})/);
+    if (!d) return;
+    const rest = line.slice(d.index + d[0].length);
+    let min = -1, t;
+    if ((t = rest.match(/(\d{1,2})\s*:\s*([0-5]\d)(?!\d)/))) min = Number(t[1]) * 60 + Number(t[2]);
+    else if ((t = rest.match(/(\d{1,2})\s*時間(?:\s*(\d{1,2})\s*分)?/))) min = Number(t[1]) * 60 + Number(t[2] || 0);
+    else if ((t = rest.match(/(\d{1,3})\s*分/))) min = Number(t[1]);
+    if (min < 0) return;
+    const mo = Number(d[2]), da = Number(d[3]);
+    let y = d[1] ? Number(d[1]) : Number(today.slice(0, 4));
+    const mk = yy => `${yy}-${String(mo).padStart(2, '0')}-${String(da).padStart(2, '0')}`;
+    if (!d[1] && mk(y) > today) y--; // 年が無いときは、今日より先にならない年にする
+    const date = mk(y), dt = new Date(date + 'T00:00:00Z');
+    if (isNaN(dt) || dt.toISOString().slice(0, 10) !== date || seen[date]) return;
+    seen[date] = true; out.push({ date: date, minutes: min });
+  });
+  return out.sort((a, b) => a.date < b.date ? -1 : 1);
+}
+function importSheet() {
+  sheet(`<h2>ねこ勤怠の時間を入れる</h2><p class="muted" style="margin:-4px 0 10px">Gemini に ねこ勤怠の「月」の画面のスクショを送って「きろく」と言うと、下の形の文が返ってくるよ。それをここにはりつけてね<br>例：12/5 1:28</p><textarea class="rep" id="imp-text" placeholder="12/5 1:28&#10;12/6 2:10" style="min-height:130px"></textarea><div id="imp-prev"></div><button class="btn main" id="imp-save" style="margin-top:10px" disabled>この内容で入れる</button><p class="msg" id="imp-msg" role="status" aria-live="polite"></p>`, el => {
+    const ta = el.querySelector('#imp-text'), prev = el.querySelector('#imp-prev'), save = el.querySelector('#imp-save'), msg = el.querySelector('#imp-msg');
+    let days = [];
+    const jpd = d => `${Number(d.slice(5, 7))}/${Number(d.slice(8, 10))}`;
+    const show2 = () => {
+      days = parseDays(ta.value, S.today);
+      const ok = days.filter(d => d.date >= S.importFrom && d.date <= S.today), old = days.length - ok.length;
+      prev.innerHTML = days.length ? `<p class="muted" style="margin:10px 0 0">読めた日：${ok.length}日・合計 ${hm(ok.reduce((a, d) => a + d.minutes, 0))}${old ? `（${jpd(S.importFrom)}より前などの${old}日は入れません）` : ''}</p>${ok.map(d => `<div class="sbrow"><span>${jpd(d.date)}</span><span>${hm(d.minutes)}</span></div>`).join('')}` : (ta.value.trim() ? '<p class="muted" style="margin:10px 0 0">読める行がないよ。「12/5 1:28」の形で1日1行にしてね</p>' : '');
+      days = ok; save.disabled = !ok.length;
+    };
+    ta.oninput = show2;
+    save.onclick = () => {
+      el.querySelectorAll('button,textarea').forEach(x => x.disabled = true); msg.textContent = '保存中…';
+      call('importDays', days).then(res => {
+        el.remove(); apply(res.state); H = null; loadLog(S.today.slice(0, 7));
+        toast(res.done.length ? `${res.done.length}日ぶん入れたよ・${res.exp >= 0 ? '+' : ''}${res.exp}EXP・${res.coins >= 0 ? '+' : ''}${res.coins}コイン${res.levelUp ? `・Lv${res.levelUp}にアップ！` : ''}` : 'もう入っていたよ（変わりなし）');
+      }).catch(e => { el.querySelectorAll('button,textarea').forEach(x => x.disabled = false); msg.textContent = e.message || '保存できませんでした。もう一度押してね'; });
+    };
+  });
+}
 function editRecord(r, date) {
   const id = 'm' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); // 二度押ししても1回だけ記録される
   let subj = r ? r.subject : (pick.subject || S.subjects[0]);
