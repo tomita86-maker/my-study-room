@@ -254,7 +254,7 @@ select{padding-right:34px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='
   <!-- 計画のルート -->
   <section id="v-route" class="hide">
     <div class="wkhead"><h2>計画のルート</h2><button class="lnk" data-go="home">ホームへ</button></div>
-    <p class="muted" style="margin:-4px 0 12px">上から順に進む本の道すじだよ（塾の計画の順番がもと）。本をタップすると、進み具合や「いつまでに」を直せる</p>
+    <p class="muted" style="margin:-4px 0 12px">上から順に進む本の道すじだよ。本をタップすると、進み具合や「いつまでに」を直せる</p>
     <div id="rt-full"></div>
   </section>
 
@@ -491,7 +491,7 @@ function renderWeekly() {
   box.innerHTML = '';
   if (!w || !w.items.length) {
     $('wk-count').textContent = ''; $('wk-edit').classList.add('hide');
-    box.innerHTML = '<p class="muted" style="margin:0 0 10px">今週「これだけはやる」を3つ決めよう。日曜にお兄ちゃんと決めるのがおすすめ</p><button class="btn main" id="wk-new">3つを決める</button>';
+    box.innerHTML = '<p class="muted" style="margin:0 0 10px">今週「これだけはやる」を3つ決めよう。水曜にお兄ちゃんと決めた宿題から写そう</p><button class="btn main" id="wk-new">3つを決める</button>';
     $('wk-new').onclick = () => editWeekly('new');
     return;
   }
