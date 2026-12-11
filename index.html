@@ -626,7 +626,7 @@ function renderRoute() {
       e.className = `bk ${k}${i === bs.length - 1 ? ' last' : ''}`;
       e.innerHTML = `<span class="dot">${k === 'dn' ? '✓' : i + 1}</span><span class="bd"><span class="nm"></span>${k === 'cur' ? `<span class="bar"><i style="width:${b.st.pct}%"></i></span><span class="ln"></span>` : ''}</span>`;
       const nm = e.querySelector('.nm'); nm.textContent = b.name;
-      if (b.src) { const t = document.createElement('span'); t.className = 'src'; t.textContent = b.src === '塾' ? '塾の計画' : b.src === '学校・塾' ? '学校と塾の計画' : b.src === '学校' ? '学校の本' : b.src; nm.appendChild(t); }
+      if (b.src && b.src !== '塾') { const t = document.createElement('span'); t.className = 'src'; t.textContent = (b.src === '学校' || b.src === '学校・塾') ? '学校の本' : b.src; nm.appendChild(t); }
       if (k === 'cur') {
         const ln = e.querySelector('.ln');
         if (b.st.tone === 'setup') ln.textContent = 'タップして「全部の量」と「いまどこ」を入れよう';
